@@ -1,0 +1,71 @@
+═══════════════════════════════════════════════════════════
+  INSTRUÇÕES PARA UPLOAD NA HOSTINGER
+═══════════════════════════════════════════════════════════
+
+📦 ARQUIVO PRONTO: HOSTINGER_UPLOAD.tar.gz
+
+🚀 PASSOS SIMPLES:
+
+1. Entre no Painel da Hostinger
+2. Vá em "Gerenciador de Arquivos"
+3. Navegue até a pasta "public_html"
+4. DELETE TUDO que está dentro de public_html
+5. Faça UPLOAD do arquivo HOSTINGER_UPLOAD.tar.gz
+6. EXTRAIA o arquivo dentro de public_html
+7. Acesse seu site: https://wheat-lemur-290123.hostingersite.com/
+
+═══════════════════════════════════════════════════════════
+
+✅ SOLUÇÃO DO ERRO 403:
+
+O erro 403 acontecia porque:
+- Faltava o arquivo index.html na raiz
+- Faltava o arquivo .htaccess configurado
+- A estrutura de pastas estava errada
+
+Agora está TUDO PRONTO para funcionar!
+
+═══════════════════════════════════════════════════════════
+
+📂 ESTRUTURA CORRETA (após extrair):
+
+public_html/
+  ├── .htaccess          ← Configuração do servidor
+  ├── index.html         ← Página principal
+  ├── favicon.png        ← Ícone do site
+  └── assets/            ← CSS, JS e imagens
+      ├── index-xxxxx.js
+      ├── index-xxxxx.css
+      └── ...
+
+═══════════════════════════════════════════════════════════
+
+⚙️ O QUE FOI FEITO:
+
+✓ Build otimizado para produção
+✓ Arquivo .htaccess configurado para SPA
+✓ Redirecionamento HTTPS automático
+✓ Cache de arquivos estáticos
+✓ Compressão Gzip habilitada
+✓ Todas as rotas funcionando
+
+═══════════════════════════════════════════════════════════
+
+❓ PROBLEMAS?
+
+1. Erro 403 ainda aparece?
+   → Verifique se extraiu o arquivo DENTRO de public_html
+   → Certifique-se que deletou os arquivos antigos antes
+
+2. Página em branco?
+   → Limpe o cache do navegador (Ctrl + Shift + Del)
+   → Verifique se TODOS os arquivos foram extraídos
+
+3. Links não funcionam?
+   → Verifique se o .htaccess está presente
+
+═══════════════════════════════════════════════════════════
+
+✨ PRONTO! Seu site estará funcionando perfeitamente!
+
+═══════════════════════════════════════════════════════════
