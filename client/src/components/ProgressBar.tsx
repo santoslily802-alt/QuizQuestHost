@@ -1,20 +1,28 @@
-import { Progress } from "@/components/ui/progress";
-
 interface ProgressBarProps {
   current: number;
   total: number;
+  className?: string;
 }
 
-export default function ProgressBar({ current, total }: ProgressBarProps) {
+export default function ProgressBar({ current, total, className = "" }: ProgressBarProps) {
   const percentage = (current / total) * 100;
-  
+
   return (
-    <div className="w-full space-y-2" data-testid="progress-container">
-      <div className="flex justify-between items-center text-sm text-muted-foreground">
-        <span>Questão {current} de {total}</span>
-        <span>{Math.round(percentage)}%</span>
+    <div className={`w-full ${className}`}>
+      <div className="flex justify-between items-center mb-3">
+        <span className="text-white text-sm font-medium">
+          Pergunta {current} de {total}
+        </span>
+        <span className="text-muted-foreground text-sm font-medium">
+          {Math.round(percentage)}%
+        </span>
       </div>
-      <Progress value={percentage} className="h-2" data-testid="progress-bar" />
+      <div className="w-full h-1 bg-gray-800 rounded-full overflow-hidden">
+        <div
+          className="h-full bg-[#FFD700] transition-all duration-300 ease-out"
+          style={{ width: `${percentage}%` }}
+        />
+      </div>
     </div>
   );
 }

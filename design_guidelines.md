@@ -1,159 +1,125 @@
-# GiftQuest - Perfume Quiz Design Guidelines
+# Design Guidelines - Quiz de Perfumes Naipers Club
 
 ## Design Approach
-**Reference-Based Approach**: Drawing inspiration from luxury e-commerce platforms like Sephora and Jo Malone, combined with the clean interactivity of Typeform. The design should evoke sophistication, elegance, and sensory experience while maintaining excellent usability for the quiz flow.
+**Reference-Based Approach**: Sistema de quiz interativo inspirado em formulários modernos como Typeform e Google Forms, com estética premium para produtos de perfumaria de luxo.
 
-## Core Design Principles
-- **Sensory Elegance**: Visual design should evoke the refined, luxurious nature of premium perfumes
-- **Focused Progression**: One question at a time with clear visual progression
-- **Breathing Space**: Generous whitespace to reduce cognitive load and enhance focus
-- **Smooth Transitions**: Gentle animations that feel premium, not distracting
+## Design Principles
+- **Progressão Clara**: Interface guiada passo a passo, uma pergunta por vez
+- **Elegância Premium**: Visual sofisticado alinhado com produtos de perfumaria
+- **Rastreabilidade Completa**: Sistema administrativo robusto para análise de dados
 
-## Typography System
-**Primary Font**: Sora (Google Fonts)
-- Headings (h1): 600 weight, 3xl to 5xl sizes
-- Subheadings (h2-h3): 500 weight, xl to 2xl sizes
-- Question Text: 500 weight, 2xl size
-
-**Secondary Font**: Inter (Google Fonts)
-- Body text: 400 weight, base to lg sizes
-- Labels and hints: 400 weight, sm to base sizes
-- Buttons: 500 weight, base size
+## Typography
+- **Primary Font**: Tipografia elegante e moderna via Google Fonts
+- **Question Headings**: Font-size grande e bold para perguntas principais (text-2xl to text-4xl)
+- **Option Text**: Tamanho médio, legível (text-base to text-lg)
+- **Admin Dashboard**: Tipografia funcional com hierarquia clara para dados tabulares
 
 ## Layout System
-**Spacing Units**: Tailwind spacing using 4, 6, 8, 12, 16, 24 as primary values
-- Container max-width: max-w-4xl for quiz content
-- Section padding: py-12 to py-24
-- Card/Component spacing: p-6 to p-8
-- Element gaps: gap-4 to gap-8
-
-**Quiz Container**:
-- Centered vertically and horizontally for each question
-- Maximum width of 800px for optimal readability
-- Generous padding on all sides (p-8 to p-12)
+- **Spacing Units**: Tailwind primitives consistentes - principalmente p-4, p-6, p-8, m-4, m-6, gap-4, gap-6
+- **Question Containers**: Layout centralizado com max-width para leitura confortável (max-w-2xl to max-w-4xl)
+- **Admin Dashboard**: Layout de grid responsivo para tabelas de dados
 
 ## Component Library
 
 ### Quiz Flow Components
-**Question Cards**:
-- Large, centered cards with subtle elevation
-- Rounded corners (rounded-2xl)
-- Question number indicator at top
-- Question text prominent and centered
-- Answer options displayed as large, tappable cards
-- Progress bar fixed at top of screen
+**Question Cards**
+- Container com padding generoso (p-8)
+- Pergunta centralizada com texto grande
+- Opções de resposta em grid ou lista vertical
+- Botões de opção claramente clicáveis
+- Feedback visual imediato ao selecionar
 
-**Answer Options**:
-- Grid layout: 2 columns on desktop, 1 column on mobile
-- Each option as a card with hover elevation effect
-- Sufficient padding for easy touch targets (p-6)
-- Icon or image support for visual answers
-- Clear selected state with subtle border treatment
+**Progress Indicator**
+- Indicador de progresso no topo da tela
+- Mostra pergunta atual / total de perguntas
+- Barra de progresso visual opcional
 
-**Progress Indicator**:
-- Linear progress bar at screen top
-- Shows current question number and total
-- Smooth animated transitions between questions
+**Navigation Controls**
+- Botão "Próxima" aparece após seleção
+- Botão "Voltar" para perguntas anteriores
+- Estados disabled/enabled claros
 
-### Results Components
-**Results Display**:
-- Hero section with recommended perfume
-- Large product card with image placeholder
-- Personality profile based on answers
-- Secondary recommendations in grid (2-3 columns)
-- Share buttons prominently displayed
+### Admin Dashboard Components
+**Data Tables**
+- Tabelas responsivas com scroll horizontal
+- Headers fixos para navegação fácil
+- Linhas alternadas para melhor leitura
+- Ações rápidas (visualizar, editar, deletar)
 
-### Admin Dashboard
-**Analytics Cards**:
-- Grid layout (grid-cols-1 md:grid-cols-3)
-- Metric cards with large numbers
-- Simple line/bar chart visualizations
-- Response breakdown tables
-- Clean, data-focused design
+**Analytics Cards**
+- Cards com métricas principais
+- Gráficos de distribuição de respostas
+- Estatísticas de conclusão do quiz
 
-### Navigation
-**Header**:
-- Minimal header with logo centered
-- Progress indicator integrated
-- Exit quiz option (subtle, top-right)
+## Page Structures
 
-**Footer**:
-- Minimal on quiz pages
-- Standard footer on landing/results pages
-- Privacy and contact links
+### Quiz Pages (Multi-Step Flow)
+1. **Welcome/Landing Page**
+   - Logo Naipers Club centralizado
+   - Título e descrição do quiz
+   - Botão CTA grande "Começar Quiz"
+   - Imagens de perfumes/produtos
 
-## Animations
-**Transitions** (use sparingly):
-- Question transitions: Gentle fade and slide (300ms)
-- Answer selection: Subtle scale on hover (150ms)
-- Progress bar: Smooth fill animation (400ms)
-- Results reveal: Staggered fade-in for recommendations (200ms delay between items)
+2. **Question Pages (1-N)**
+   - Cada pergunta em página separada
+   - Layout limpo e focado
+   - Imagens relacionadas quando apropriado
+   - Sistema de navegação consistente
 
-**No Background Animations**: Static, elegant backgrounds only
+3. **Results/Completion Page**
+   - Mensagem de conclusão
+   - Resumo das respostas (opcional)
+   - CTA para próximas ações
+   - Informações de contato/follow-up
+
+### Admin Dashboard Pages
+1. **Dashboard Overview**
+   - Cards com estatísticas principais
+   - Gráficos de tendências
+   - Acesso rápido a seções
+
+2. **Responses Data Table**
+   - Lista completa de respostas
+   - Filtros e busca
+   - Exportação de dados
+
+3. **Analytics Page**
+   - Visualizações detalhadas
+   - Análise por pergunta
+   - Insights de comportamento
 
 ## Images
+**Required Images**:
+- Logo Naipers Club: Header de todas as páginas
+- Fotos de Produtos (photo_1 a photo_8): Usadas contextualmente nas perguntas
+- Vídeo Promocional (IMG_7308.MP4): Hero section ou página de boas-vindas
 
-### Hero Section (Landing Page)
-**Large hero image**: Yes - Elegant lifestyle image suggesting luxury perfumes
-- Full-width background image with overlay
-- Image should show: Perfume bottles in sophisticated setting, or abstract fragrance-inspired visuals
-- Overlay: Subtle gradient to ensure text readability
-- Positioned: Top of landing page, 70-80vh height
-- CTA buttons: Blurred background treatment (backdrop-blur-sm bg-white/20)
+**Image Placement**:
+- Hero: Vídeo ou imagem full-width no topo da landing page
+- Questions: Imagens de produtos como visual reference em perguntas específicas
+- Admin: Miniaturas em tabelas de dados quando relevante
 
-### Quiz Questions
-**Question Images**: Optional visual support
-- Small icons or illustrations for certain question types
-- Positioned: Above question text when used
-- Style: Line art or minimal illustrations, not photographs
+## Responsive Behavior
+- Mobile-first: Quiz otimizado para dispositivos móveis
+- Botões touch-friendly (min-height: 44px)
+- Imagens responsivas (aspect-ratio mantido)
+- Admin dashboard: Tabelas com scroll horizontal em mobile
 
-### Results Page
-**Product Images**: Placeholder boxes for perfume recommendations
-- Aspect ratio: 3:4 (portrait orientation)
-- Positioned: Central in product cards
-- Fallback: Elegant gradient placeholder
+## Animation & Interactions
+**Minimal e Funcional**:
+- Transições suaves entre perguntas (fade-in/slide)
+- Hover states em botões e opções
+- Loading states durante salvamento de dados
+- Sem animações desnecessárias que atrapalhem performance
 
-### Admin Dashboard
-**No decorative images**: Data visualization only through charts and tables
+## Accessibility
+- Focus states visíveis em todos os elementos interativos
+- Labels claros para inputs e botões
+- Contraste adequado em todos os textos
+- Navegação por teclado funcional
 
-## Page Structure
-
-### Landing Page (5-6 sections):
-1. Hero: Large image with quiz title and start CTA
-2. About: Brief explanation of the quiz purpose
-3. Features: 3-column grid of benefits
-4. How It Works: Step-by-step process (3 steps)
-5. Testimonials: 2-column grid with user feedback
-6. Final CTA: Prominent start button
-
-### Quiz Flow:
-- Single question per screen
-- Fixed progress bar at top
-- Navigation buttons at bottom
-- Clean, distraction-free layout
-
-### Results Page:
-- Hero with main recommendation
-- Personality profile section
-- Alternative recommendations grid
-- Share/restart CTAs
-
-### Admin Dashboard:
-- Sidebar navigation (fixed)
-- Main content area with metric cards
-- Data tables and charts below metrics
-- Filter controls at top of data sections
-
-## Accessibility & Responsiveness
-- High contrast for all text
-- Keyboard navigation support for quiz flow
-- Focus indicators on all interactive elements
-- Mobile-first responsive breakpoints (sm, md, lg, xl)
-- Touch-friendly button sizes (minimum 44x44px)
-
-## Visual Treatment Notes
-- Avoid vibrant colors in base design (designer will select palette)
-- Maintain consistent border radius throughout (rounded-xl for cards, rounded-lg for buttons)
-- Use subtle shadows for depth (shadow-sm to shadow-lg)
-- Ensure proper spacing between interactive elements for easy clicking
-- Quiz should feel focused and calming, not overwhelming
+## Technical Constraints for Hostinger
+- Caminhos de assets relativos (não absolutos)
+- Arquivo .htaccess para rotas funcionarem
+- Build otimizado com chunks pequenos
+- Compatibilidade com MySQL da Hostinger

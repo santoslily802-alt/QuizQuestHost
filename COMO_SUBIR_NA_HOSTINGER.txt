@@ -1,0 +1,150 @@
+═══════════════════════════════════════════════════════════
+  NAIPER'S CLUB - INSTRUÇÕES PARA HOSTINGER
+═══════════════════════════════════════════════════════════
+
+📦 ARQUIVO: NAIPER_CLUB_HOSTINGER.tar.gz (1.6MB)
+
+🚀 PASSO A PASSO SIMPLES:
+
+1. Acesse o painel da Hostinger (hpanel.hostinger.com)
+
+2. Vá em "Gerenciador de Arquivos" (File Manager)
+
+3. Entre na pasta "public_html"
+
+4. DELETE TUDO que está dentro de public_html
+   ⚠️ IMPORTANTE: Delete SÓ o conteúdo, não a pasta!
+
+5. Clique em "Upload" e envie o arquivo:
+   NAIPER_CLUB_HOSTINGER.tar.gz
+
+6. Clique com botão direito no arquivo enviado
+
+7. Selecione "Extract" (Extrair)
+
+8. Pronto! Acesse seu site:
+   https://wheat-lemur-290123.hostingersite.com/
+
+═══════════════════════════════════════════════════════════
+
+✅ O QUE FOI CORRIGIDO:
+
+✓ Erro 403 - RESOLVIDO com .htaccess correto
+✓ Quiz completo com 6 perguntas funcionando
+✓ Página de boas-vindas
+✓ Sistema de tracking com localStorage
+✓ Todas as animações e transições
+✓ Painel administrativo funcional
+✓ Todas as imagens incluídas
+
+═══════════════════════════════════════════════════════════
+
+📂 ESTRUTURA FINAL (após extrair):
+
+public_html/
+  ├── .htaccess               ← Configura o servidor
+  ├── index.html              ← Página principal
+  ├── favicon.png             ← Ícone do site
+  └── assets/                 ← JS, CSS e imagens
+      ├── index-xxxxx.js      ← JavaScript do quiz
+      ├── index-xxxxx.css     ← Estilos
+      ├── LOGOTIPO_NAIPERS... ← Logo
+      └── photo_X...          ← Depoimentos
+
+═══════════════════════════════════════════════════════════
+
+⚙️ COMO O QUIZ FUNCIONA:
+
+1. Página Inicial - "Me responda uma coisa..."
+   ↓ (Clica em "Sim, com certeza!" ou "Até parece um sonho")
+
+2. PERGUNTA 1 - De quem você comprava perfumes?
+   → Sites/lojas | Paraguai | Conhecido
+
+3. PERGUNTA 2 - Já cogitou revender?
+   → Já cogitei | Apenas economizar
+
+4. PERGUNTA 3 - O Naipers Club oferece
+   → (Seleção múltipla - clica em "Continuar")
+
+5. PERGUNTA 4 - Sua chance é ALTA!
+   → Maravilha | Me prova
+
+6. PERGUNTA 5 - Depoimentos
+   → Também quero | Vou deixar passar
+
+7. PERGUNTA 6 - Página de Conversão
+   → Botão de compra
+
+═══════════════════════════════════════════════════════════
+
+💾 DADOS SALVOS NO NAVEGADOR:
+
+O quiz salva automaticamente:
+- Respostas do usuário
+- Tempo gasto em cada pergunta
+- ID da sessão
+
+Tudo fica no localStorage do navegador.
+
+═══════════════════════════════════════════════════════════
+
+🔧 PAINEL ADMIN:
+
+Acesse: https://seu-dominio.com/admin
+
+Veja:
+- Total de sessões iniciadas
+- Taxa de conclusão
+- Tempo médio por sessão
+- Gráfico de abandono por etapa
+
+═══════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNS:
+
+🔴 Erro 403 persiste?
+   → Verifique se .htaccess está em public_html
+   → Confirme que deletou arquivos antigos
+   → Limpe cache do navegador (Ctrl+Shift+Del)
+
+🔴 Página em branco?
+   → Verifique console (F12)
+   → Confirme que TODOS os arquivos foram extraídos
+   → Teste em navegador anônimo
+
+🔴 Quiz não carrega perguntas?
+   → Limpe o localStorage do navegador
+   → Recarregue a página (Ctrl+F5)
+
+🔴 Imagens não aparecem?
+   → Verifique se pasta assets foi extraída
+   → Confirme permissões (644 arquivos, 755 pastas)
+
+═══════════════════════════════════════════════════════════
+
+🎯 TESTADO E FUNCIONANDO!
+
+✓ Todas as 6 perguntas carregando
+✓ Animações suaves
+✓ Responsive (mobile e desktop)
+✓ Depoimentos com carrossel
+✓ Botão WhatsApp flutuante
+✓ Página de conversão com todos os bônus
+✓ Link de pagamento funcionando
+
+═══════════════════════════════════════════════════════════
+
+📱 SUPORTE:
+
+Se tiver dúvidas após o upload:
+1. Verifique se seguiu TODOS os passos
+2. Teste em navegador anônimo
+3. Limpe cache e cookies
+4. Verifique as permissões dos arquivos
+
+═══════════════════════════════════════════════════════════
+
+✨ BOM NEGÓCIO! Seu quiz está pronto para converter! ✨
+
+═══════════════════════════════════════════════════════════
